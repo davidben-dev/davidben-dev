@@ -1,4 +1,3 @@
-<!-- HEADER -->
 <p align="center">
   <img src="./assets/gengar_azul.gif" width="110" align="absmiddle">
   <img src="./assets/davidben_logo2.gif" width="500" align="absmiddle">
@@ -7,27 +6,94 @@
 
 ---
 
-<p align="center">
+<p align="left">
+  <img src="./assets/About%20Me.png" width="180" alt="About Me">
+</p>
+
+<img src="./assets/linux_typing.gif" width="220" align="right">
+
+<p align="left">
   <i>Technology Enthusiast • Aspiring Developer</i>
-</p>
-
-<p align="center">
-I'm a technology enthusiast with a strong appreciation for the creativity and nostalgia of the 90s and 2000s internet. I enjoy exploring the digital world, discovering new things, and admiring the unique looks of old computers, retro websites, pixel art, and everything that makes technology so interesting. To me, technology is more than just tools and machines; it's also about creativity, curiosity, and a touch of nostalgia.
-</p>
-
-<p align="center">
+  <br><br>
+  I'm a technology enthusiast with a strong appreciation for the creativity and nostalgia of the 90s and 2000s internet. I enjoy exploring the digital world, discovering new things, and admiring the unique looks of old computers, retro websites, pixel art, and everything that makes technology so interesting. To me, technology is more than just tools and machines; it's also about creativity, curiosity, and a touch of nostalgia.
+  <br><br>
   <sub>★ ALWAYS LEARNING · ALWAYS CREATING ★</sub>
 </p>
+
+<br clear="right">
+
+---
+
+<p align="center">
+  <img src="./assets/work_in_progress.png" width="220" alt="Work In Progress">
+</p>
+
+<p align="center">
+  <i>I'm still learning these technologies, so this is a work in progress.<br>
+  I'm practicing, exploring and building new things with them every day.</i>
+</p>
+
+<p align="center">
+  <kbd>
+    <kbd>Languages</kbd><br><br>
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+  </kbd>
+  &nbsp;
+  <kbd>
+    <kbd>Operating Systems</kbd><br><br>
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+  </kbd>
+  &nbsp;
+  <kbd>
+    <kbd>AI Tools</kbd><br><br>
+    <img width="30" src="https://cdn.simpleicons.org/openai/white">
+    <img width="30" src="https://cdn.simpleicons.org/googlegemini/8E75B2">
+  </kbd>
+  &nbsp;
+  <kbd>
+    <kbd>Tools & Platforms</kbd><br><br>
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+  </kbd>
+</p>
+
+---
+
+<!-- TECH SKILLS -->
+<img src="./assets/tech_skills.png" width="200" alt="Tech Skills" align="right" hspace="10">
+
+<p align="left">
+  <b>Hardware</b><br>
+  Computer Components • PC Assembly • Troubleshooting
+  <br><br>
+  <img src="./assets/worker.gif" width="200" alt="Worker" align="right" hspace="10">
+  <b>Operating Systems</b><br>
+  Windows • Linux
+  <br><br>
+  <b>Networking</b><br>
+  Networking Fundamentals
+  <br><br>
+  <b>Tools</b><br>
+  Git • GitHub • VS Code
+</p>
+
+<br clear="right">
 
 ---
 
 <table align="center" border="0">
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=davidben-dev&show_icons=true&bg_color=0D1117&title_color=7B68EE&text_color=E6E6FA&icon_color=003E6B&hide_border=true" />
+      <img src="https://github-readme-stats.vercel.app/api?username=davidben-dev&show_icons=true&bg_color=0D1117&title_color=7B68EE&text_color=E6E6FA&icon_color=003E6B&hide_border=true">
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidben-dev&layout=compact&bg_color=0D1117&title_color=7B68EE&text_color=E6E6FA&hide_border=true" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidben-dev&layout=compact&bg_color=0D1117&title_color=7B68EE&text_color=E6E6FA&hide_border=true">
     </td>
   </tr>
 </table>
