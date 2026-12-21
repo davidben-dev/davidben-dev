@@ -4,7 +4,7 @@
   <img src="./assets/gengar_azul.gif" width="110" align="absmiddle">
 </p>
 
----
+<p align="center"><img src="./assets/divider.gif" width="100%" height="8" alt="divider"></p>
 
 <p align="left">
   <img src="./assets/About%20Me.png" width="180" alt="About Me">
@@ -22,7 +22,7 @@
 
 <br clear="right">
 
----
+<p align="center"><img src="./assets/divider.gif" width="100%" height="8" alt="divider"></p>
 
 <p align="center">
   <img src="./assets/work_in_progress.png" width="220" alt="Work In Progress">
@@ -63,7 +63,7 @@
   </kbd>
 </p>
 
----
+<p align="center"><img src="./assets/divider.gif" width="100%" height="8" alt="divider"></p>
 
 <!-- TECH SKILLS -->
 <img src="./assets/tech_skills.png" width="200" alt="Tech Skills" align="right" hspace="10">
@@ -85,7 +85,7 @@
 
 <br clear="right">
 
----
+<p align="center"><img src="./assets/divider.gif" width="100%" height="8" alt="divider"></p>
 
 <table align="center" border="0">
   <tr>
