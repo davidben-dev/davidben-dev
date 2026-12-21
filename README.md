@@ -38,28 +38,40 @@
     <kbd>Languages</kbd><br><br>
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
   </kbd>
   &nbsp;
   <kbd>
     <kbd>Operating Systems</kbd><br><br>
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+    <img width="30" src="https://cdn.simpleicons.org/apple/white">
   </kbd>
-  &nbsp;
+  <br><br>
   <kbd>
     <kbd>AI Tools</kbd><br><br>
-    <img width="30" src="https://cdn.simpleicons.org/openai/white">
     <img width="30" src="https://cdn.simpleicons.org/googlegemini/8E75B2">
+    <img width="30" src="https://cdn.simpleicons.org/claude/D97757">
+    <img width="30" src="https://cdn.simpleicons.org/githubcopilot/white">
+    <img width="30" src="https://cdn.simpleicons.org/perplexity/22B8CD">
   </kbd>
   &nbsp;
   <kbd>
     <kbd>Tools & Platforms</kbd><br><br>
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+    <img width="30" src="https://cdn.simpleicons.org/github/white">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg">
+    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
   </kbd>
 </p>
 
@@ -69,18 +81,18 @@
 <img src="./assets/tech_skills.png" width="200" alt="Tech Skills" align="right" hspace="10">
 
 <p align="left">
-  <b>Hardware</b><br>
-  Computer Components • PC Assembly • Troubleshooting
+  <b>🖥️ Hardware</b><br>
+  PC Components • PC Assembly • Hardware Maintenance • Troubleshooting
   <br><br>
   <img src="./assets/worker.gif" width="200" alt="Worker" align="right" hspace="10">
-  <b>Operating Systems</b><br>
-  Windows • Linux
+  <b>💿 Operating Systems</b><br>
+  Windows • Linux • System Configuration • OS Fundamentals
   <br><br>
-  <b>Networking</b><br>
-  Networking Fundamentals
+  <b>🌐 Networking</b><br>
+  Networking Fundamentals • Network Connectivity • Basic Troubleshooting
   <br><br>
-  <b>Tools</b><br>
-  Git • GitHub • VS Code
+  <b>🛠️ Tools & Development</b><br>
+  Git • GitHub • VS Code • Version Control • Development Environment
 </p>
 
 <br clear="right">
